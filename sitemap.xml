@@ -1,25 +1,24 @@
----
-layout: null
----
-{%-if site.plainwhite.sitemap -%}
-    <?xml version="1.0" encoding="UTF-8"?>
-    <urlset
-        xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
-        xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
-        xsi:schemaLocation="http://www.sitemaps.org/schemas/sitemap/0.9
-                http://www.sitemaps.org/schemas/sitemap/0.9/sitemap.xsd">
-        <url>
-            <loc>{{ site.url }}</loc>
-	    <lastmod>{{ 'now' | date_to_xmlschema }}</lastmod>
-            <priority>1.00</priority>
-        </url>
-        {%- for post in site.posts -%}
-            <url>
-                <loc>{{ site.url }}{{ post.url }}</loc>
-                <lastmod>{{ post.date | date_to_xmlschema }}</lastmod>
-                <changefreq>weekly</changefreq>
-                <priority>0.80</priority>
-            </url>
-        {%- endfor -%}
-    </urlset>    
-{%- endif -%}
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+  <url><loc>https://zifter.github.io/dice-roller/privacy/</loc></url>
+  <url><loc>https://zifter.github.io/general/2019/09/01/startup.html</loc></url>
+  <url><loc>https://zifter.github.io/programming/2019/09/02/csharp-crossplatform.html</loc></url>
+  <url><loc>https://zifter.github.io/programming/gamedev/2019/09/03/particle-bug.html</loc></url>
+  <url><loc>https://zifter.github.io/programming/2019/09/13/dll-import.html</loc></url>
+  <url><loc>https://zifter.github.io/programming/2019/09/13/priority-inversion.html</loc></url>
+  <url><loc>https://zifter.github.io/general/web/2019/09/14/i-hate-qaru-site.html</loc></url>
+  <url><loc>https://zifter.github.io/programming/2019/09/14/python-best-project.html</loc></url>
+  <url><loc>https://zifter.github.io/programming/gamedev/2019/09/15/ugly-file-hacks.html</loc></url>
+  <url><loc>https://zifter.github.io/programming/general/2019/09/16/astronomy.html</loc></url>
+  <url><loc>https://zifter.github.io/programming/network/gamedev/2019/10/22/latency.html</loc></url>
+  <url><loc>https://zifter.github.io/offtopic/programming/2020/02/02/american-gods-goof.html</loc></url>
+  <url><loc>https://zifter.github.io/chatbot/programming/2020/03/15/telegram_bot_api.html</loc></url>
+  <url><loc>https://zifter.github.io/programming/2020/09/06/leetcode-hack.html</loc></url>
+  <url><loc>https://zifter.github.io/programming/2020/09/16/max-disassemble.html</loc></url>
+  <url><loc>https://zifter.github.io/offtopic/2020/10/28/patch-music-nostalgia.html</loc></url>
+  <url><loc>https://zifter.github.io/offtopic/2021/01/09/fenix-book-review.html</loc></url>
+  <url><loc>https://zifter.github.io/offtopic/2021/01/09/remote-work-review.html</loc></url>
+  <url><loc>https://zifter.github.io/devops/2021/09/12/domain-expiration-prometheus-exporter.html</loc></url>
+  <url><loc>https://zifter.github.io/offtopic/gamedev/2021/12/10/nicknames-in-games.html</loc></url>
+  <url><loc>https://zifter.github.io/devops/2022/02/20/k8s-keda-autoscaling-example.html</loc></url>
+</urlset>

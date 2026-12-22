@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<feed xmlns="http://www.w3.org/2005/Atom" xml:lang="ru">
+  <id>https://zifter.github.io/feed.xml</id>
+  <title>[zifter] tech blog</title>
+  <link href="https://zifter.github.io/feed.xml" rel="self" type="application/atom+xml"/>
+  <link href="https://zifter.dev/ru/" rel="alternate" type="text/html"/>
+  <updated>2026-12-22T00:00:00Z</updated>
+  <author><name>zifter</name></author>
+  <entry>
+    <id>https://zifter.github.io/moved-to-zifter-dev</id>
+    <title>Блог переехал на zifter.dev</title>
+    <link href="https://zifter.dev/ru/rss.xml" rel="alternate" type="application/rss+xml"/>
+    <published>2026-12-22T00:00:00Z</published>
+    <updated>2026-12-22T00:00:00Z</updated>
+    <content type="html">&lt;p&gt;Новый адрес фида: &lt;a href="https://zifter.dev/ru/rss.xml"&gt;https://zifter.dev/ru/rss.xml&lt;/a&gt;. Подпишитесь на него: этот фид больше не обновляется.&lt;/p&gt;</content>
+  </entry>
+</feed>
